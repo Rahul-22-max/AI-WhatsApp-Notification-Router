@@ -1,0 +1,9 @@
+media_id,audio_path,duration_seconds,transcript,speaker_id
+vn_004,media/vn_004.mp3,14,Hey please remember to pack the project hardware kit before leaving for lab today.,u_049
+vn_005,media/vn_005.mp3,8,Are we still meeting at the cafeteria at 4 PM or moved to library?,u_050
+vn_006,media/vn_006.mp3,22,"Hi Arun, calling about the package mixup at Bluebell apartments. Give me a call back.",u_051
+vn_007,media/vn_007.mp3,18,Faculty office reminder regarding supervisor signature on the internship form.,u_052
+vn_008,media/vn_008.mp3,30,Emergency alert: water supply shut off in block C due to pipe repair until 6 PM.,u_053
+vn_009,media/vn_009.mp3,11,Can you share the UPI payment screenshot once you complete the transfer?,u_054
+vn_012,media/vn_012.mp3,15,We updated the deployment scripts. Check Slack channel for details.,u_048
+vn_014,media/vn_014.mp3,25,"Hi, mom sent the homemade snacks package with your cousin. Pick up from hostel gate.",u_049

@@ -1,0 +1,18 @@
+group_id,group_name,group_type,description,is_official,default_priority
+group_001,Group_001_work_team,work_team,Official communication group for work_team,True,high
+group_002,Group_002_faculty_advising,faculty_advising,Official communication group for faculty_advising,True,high
+group_003,Group_003_family_home,family_home,Official communication group for family_home,False,medium
+group_004,Group_004_housing_apartment,housing_apartment,Official communication group for housing_apartment,True,medium
+group_005,Group_005_alumni_network,alumni_network,Official communication group for alumni_network,False,medium
+group_008,Group_008_buy_sell,buy_sell,Official communication group for buy_sell,False,medium
+group_009,Group_009_spam_broadcast,spam_broadcast,Official communication group for spam_broadcast,False,medium
+group_010,Group_010_work_team,work_team,Official communication group for work_team,True,high
+group_011,Group_011_faculty_advising,faculty_advising,Official communication group for faculty_advising,True,high
+group_012,Group_012_family_home,family_home,Official communication group for family_home,False,medium
+group_014,Group_014_housing_apartment,housing_apartment,Official communication group for housing_apartment,True,medium
+group_015,Group_015_alumni_network,alumni_network,Official communication group for alumni_network,False,medium
+group_016,Group_016_buy_sell,buy_sell,Official communication group for buy_sell,False,medium
+group_018,Group_018_spam_broadcast,spam_broadcast,Official communication group for spam_broadcast,False,medium
+group_021,Group_021_work_team,work_team,Official communication group for work_team,True,high
+group_022,Group_022_faculty_advising,faculty_advising,Official communication group for faculty_advising,True,high
+group_023,Group_023_family_home,family_home,Official communication group for family_home,False,medium

@@ -1,0 +1,12 @@
+media_id,image_path,ocr_extracted_text,detected_labels,poster_category
+img_002,media/img_002.jpg,Airline Ticket Refund Receipt. Verified Transaction. Booking Ref: Airline 9921,"receipt, document, travel",transaction
+img_003,media/img_003.jpg,Ladakh Adventure Travel Poster. 7 Nights Package @ Rs 17999. Special Discount Offer,"mountains, travel poster, banner",promotion
+img_004,media/img_004.jpg,Sprint Deployment Sync Agenda. Release Rollback Checklist & Open Issues,"slides, code, agenda",work
+img_007,media/img_007.jpg,Shopee Delivery Service Slip. Tracking #SHP88321. Pickup 2-5 PM Today,"courier, receipt, package",logistics
+img_008,media/img_008.jpg,Blue Denim Jacket Photo & Kurtas Clearance Sale Gate 2,"clothing, fashion, item photo",personal_sell
+img_010,media/img_010.jpg,Mega Shopping Sale 50% OFF. Exclusive Benefit for Loyalty Members,"sale banner, offer, promo",promotion
+img_011,media/img_011.jpg,School Official Circular: Field Trip Permission Form & Guidelines,"official document, school letterhead",education
+img_012,media/img_012.jpg,Faculty Advising Notice: Deadline for Internship Approval Forms is Today 5 PM,"university notice, deadline alert",urgent_education
+img_023,media/img_023.jpg,Fire Safety Maintenance Notice. Elevators Paused 9 AM - 11 AM Tomorrow,"building notice, warning",building_alert
+img_024,media/img_024.jpg,Financial Market Update Chart: Nvidia TSMC Earnings Comparison,"stock chart, market research",market_news
+img_025,media/img_025.jpg,Airport Road Real Estate Plots Sale. Token Rs 11000 Launch Price Offer,"property flyer, plot map",promotional_real_estate

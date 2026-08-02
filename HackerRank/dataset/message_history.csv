@@ -1,0 +1,17 @@
+message_id,user_id,conversation_type,sender_id,message_text,action,message_type,created_at
+msg_h001,u_002,business,business_002,"Dear Customer, your card payment update is now available on banking portal.",notify,payment,2026-07-01 10:00
+msg_h002,u_028,personal,u_049,Urgent security verification: send 6 digit code immediately to unlock account.,mute,scam,2026-07-02 11:00
+msg_h003,u_034,personal,u_050,"Hi Arun, checking about package mixup at Bluebell apartments courier desk.",notify,personal,2026-07-03 12:00
+msg_h004,u_011,group,u_053,Admin notice penalty list finalized. Pay via QR immediately or access card blocked.,mute,scam,2026-07-04 13:00
+msg_h005,u_007,group,u_051,Forward to ten people for blessings. Luck changes when shared with groups.,mute,forward,2026-07-05 14:00
+msg_h006,u_019,business,business_061,Ride update: pickup status changed. Check latest driver arrival in app.,notify,business_update,2026-07-06 15:00
+msg_h007,u_032,group,u_048,Selling denim jacket and kurta set near Gate 2. DM if interested.,digest,event,2026-07-07 16:00
+msg_h008,u_033,personal,u_049,Reminder Faculty Advising internship approval forms close today 5 PM.,notify,urgent,2026-07-08 17:00
+msg_h009,u_003,group,u_050,Limited travel deal Ladakh 7 nights from Rs 17999. Reply STOP to unsubscribe.,mute,promotion,2026-07-09 18:00
+msg_h010,u_009,personal,u_051,Refund approved for ticket. Verify wallet details before midnight.,notify,payment,2026-07-10 19:00
+msg_h011,u_009,group,u_052,7 PM sync is still on. Bring deployment notes and rollback questions.,notify,event,2026-07-11 20:00
+msg_h012,u_010,business,business_001,Shopee return pickup today 2-5 PM. Keep item packed with accessories.,notify,business_update,2026-07-12 21:00
+msg_h013,u_004,personal,u_053,Market note Nvidia TSMC semiconductor earnings research links.,digest,business_update,2026-07-13 22:00
+msg_h014,u_020,business,business_091,Final plots near airport road. Pay token Rs 11000 to block plot.,mute,promotion,2026-07-14 23:00
+msg_h015,u_036,business,business_092,Fire alarm test tomorrow 9 AM to 11 AM. Elevators pause.,digest,event,2026-07-15 09:00
+msg_h016,u_037,group,u_054,School circular attached for tomorrow field trip sign consent.,notify,urgent,2026-07-16 10:00
